@@ -18,5 +18,5 @@ cmake -S "$ROOT" -B "$ROOT/build" -G "${CMAKE_GENERATOR:-Ninja}" \
   -DOsiCBC_ROOT="$ROOT/vendor/cbc" \
   -DCMAKE_INSTALL_PREFIX="$ROOT/mzn-analyse" \
   -DCMAKE_OSX_ARCHITECTURES="${CMAKE_OSX_ARCHITECTURES:-arm64}" \
-  -DCMAKE_OSX_DEPLOYMENT_TARGET="12.0"
+  -DCMAKE_OSX_DEPLOYMENT_TARGET="13.3"
 cmake --build "$ROOT/build" --config Release --target install
